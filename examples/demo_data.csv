@@ -1,0 +1,3 @@
+KEY,deviceid,instanceID,q1,q2,q2_a,q2_b,q2_c,notes
+uuid:demo-1,device-demo-1,uuid:instance-1,1,a c,1,0,1,Demo record one
+uuid:demo-2,device-demo-2,uuid:instance-2,0,b,0,1,0,Demo record two

@@ -1,0 +1,27 @@
+.pytest_cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Ignore all local datasets and spreadsheets by default.
+*.csv
+*.xlsx
+
+# Keep versioned synthetic examples.
+!examples/
+!examples/*.csv
+!examples/*.xlsx
+
+# Generated outputs
+decoded_full.xlsx
+
+# Local data and spreadsheet locks
+.~lock.*#
+
+# OS/editor noise
+.DS_Store
+
+# Codex AI
+.codex
